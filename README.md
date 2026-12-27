@@ -1,6 +1,6 @@
 ## Dashboard Preview
 
-[View the dashboard (PDF)](Transportation_Cost_Carrier_Excel.pdf)
+![Excel logistics dashboard](Excel_Dashboard.png)
 
 # Freight Cost and Carrier Performance Analysis
 
